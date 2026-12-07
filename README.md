@@ -9,16 +9,26 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Exploring+Technology+and+Innovation;Learning+to+Build+Useful+Things;Web3+%7C+AI+%7C+Web+Development;Researching%2C+Learning+and+Growing" alt="Typing SVG" />
 
+<div align="center">
+<table>
+<tr>
+<td>
 <a href="https://x.com/_erderm">
 <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" />
 </a>
+</td>
+<td>
 <a href="https://bit.ly/ErdermPortfolio">
-<img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=notion&logoColor=white" />
+<img src="https://img.shields.io/badge/PORTFOLIO-2563EB?style=for-the-badge&logo=notion&logoColor=white" />
 </a>
+</td>
+<td>
 <a href="mailto:ererview@gmail.com">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+<img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
-
+</td>
+</tr>
+</table>
 </div>
 
 ## 👋 About Me
