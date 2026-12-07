@@ -164,9 +164,9 @@ As I complete projects, I'll document them here and share what I've learned alon
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Erderm001&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=Erderm001&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Erderm001&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Erderm001&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 
 <img src="https://streak-stats.demolab.com?user=Erderm001&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
