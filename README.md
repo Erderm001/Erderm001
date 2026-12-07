@@ -1,244 +1,186 @@
+&#x20;\<div align="center">
 
-<div align="center">
+# Erderm
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:09090B,50:312E81,100:1D4ED8&text=ERDERM&fontColor=FFFFFF&fontSize=68&fontAlignY=43&desc=Exploring%20Technology%20%7C%20Building%20Possibilities&descAlignY=67&descSize=16" width="100%" />
+### Medical Student | Web3 Contributor | AI & ML Intern
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1200&color=A5B4FC&center=true&vCenter=true&width=850&lines=Medical+Student+%7C+Web3+Contributor;AI+%26+ML+Intern+at+iDICE;Exploring+Python+and+Emerging+Technologies;Learning%2C+Building+and+Growing" alt="Introduction" />
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:111827,50:1E3A5F,100:2563EB&height=180&section=header&text=Welcome%20to%20my%20GitHub&fontSize=32&fontColor=ffffff&fontAlignY=38&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:111827,50:1E3A5F,100:2563EB\&height=180\&section=header\&text=Welcome%20to%20my%20GitHub\&fontSize=32\&fontColor=ffffff\&fontAlignY=38\&animation=fadeIn)" width="100%" />
 
-<br/>
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Exploring+Technology+and+Innovation;Learning+to+Build+Useful+Things;Web3+%7C+AI+%7C+Web+Development;Researching%2C+Learning+and+Growing](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=18\&duration=3000\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=600\&lines=Exploring+Technology+and+Innovation;Learning+to+Build+Useful+Things;Web3+%7C+AI+%7C+Web+Development;Researching%2C+Learning+and+Growing)" alt="Typing SVG" />
 
-<a href="https://x.com/_erderm">
-<img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"/>
-</a>
-<a href="https://bit.ly/ErdermPortfolio">
-<img src="https://img.shields.io/badge/Portfolio-312E81?style=for-the-badge&logo=notion&logoColor=white"/>
-</a>
-<a href="mailto:ererview@gmail.com">
-<img src="https://img.shields.io/badge/Email-1D4ED8?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
 
-</div>
+\
 
----
+
+\</div>
 
 ## 👋 About Me
 
-I'm Erderm, a medical student, Web3 contributor and technology enthusiast with a growing interest in Artificial Intelligence, Machine Learning and programming.
+I'm a medical student, Web3 contributor and technology enthusiast interested in how emerging technologies can solve real world problems.
 
-My journey combines medical education, technology exploration and hands-on involvement in Web3 communities.
+My journey spans community building, content creation, education and exploring different areas of technology.
 
-I'm currently an AI and Machine Learning intern under the Investment in Digital and Creative Enterprises (iDICE) programme, where I'm developing my understanding of emerging technologies.
+I'm currently undertaking AI and Machine Learning training through the iDICE programme while building my understanding of programming and web development.
 
-I've also completed practical Python training through Coddy and gained foundational experience with Git and GitHub through Hausa Hub Cohort 1. Beyond the classroom, I've independently explored Git Bash on my PC.
+Beyond my academic and Web3 activities, I'm interested in developing practical skills that will allow me to build useful digital products, explore AI applications and make better informed decisions through research and analysis.
 
-I believe learning becomes more valuable when it's put into practice. I'm interested in opportunities that allow me to keep learning, contribute meaningfully and grow alongside people building useful technology.
-
----
+I believe in learning by doing, staying curious and continuously improving.
 
 ## 🧠 Areas of Interest & Learning
 
-<div align="center">
+\<div align="center">
 
-<table>
-<tr>
-<td align="center" width="50%">
+\<table> \<tr> \<td align="center" width="50%">
+
+### Frontend Development
+
+Interested in designing and building beautiful, responsive webpages. Revisiting HTML and CSS while working towards learning JavaScript.
+
+\</td> \<td align="center" width="50%">
 
 ### Artificial Intelligence
 
-Exploring AI concepts and applications through my iDICE internship.
+Exploring AI concepts and applications through my iDICE internship and independent learning.
 
-</td>
-<td align="center" width="50%">
+\</td> \</tr> \<tr> \<td align="center" width="50%">
 
 ### Machine Learning
 
-Developing foundational knowledge through structured training.
+Developing foundational knowledge and understanding how machine learning systems work.
 
-</td>
-</tr>
-<tr>
-<td align="center" width="50%">
+\</td> \<td align="center" width="50%">
 
-### Python
+### AI Agent Development
 
-Foundational programming knowledge gained through practical training.
+Aspiring to build useful AI agents and intelligent systems that solve practical problems.
 
-</td>
-<td align="center" width="50%">
+\</td> \</tr> \<tr> \<td align="center" colspan="2">
 
-### Web3
+### Research, Analysis & Decision Making
 
-Community building, content creation, education and ecosystem growth.
+Interested in researching complex topics, evaluating information, identifying useful insights and making informed decisions.
 
-</td>
-</tr>
-</table>
+\</td> \</tr> \<tr> \<td align="center" colspan="2">
 
-</div>
+### Web3 & Emerging Technologies
 
-## 🛠️ Technical Skills & Tools
+Contributing to communities, exploring ecosystems and following developments across the technology space.
 
-**Programming**
+\</td> \</tr> \</table>
 
-<img src="https://img.shields.io/badge/Python-Fundamentals-3776AB?style=flat-square&logo=python&logoColor=white"/>
+\</div>
 
-**Version Control & Development Tools**
+## 🛠️ Skills & Tools
 
-<img src="https://img.shields.io/badge/Git-Basic%20Experience-F05032?style=flat-square&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-Basic%20Experience-181717?style=flat-square&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/Git%20Bash-Foundational-4EAA25?style=flat-square&logo=gnubash&logoColor=white"/>
-<img src="https://img.shields.io/badge/Termux-Practical%20Experience-000000?style=flat-square&logo=android&logoColor=white"/>
+### Programming & Web Development
 
-**Current Learning**
 
-<img src="https://img.shields.io/badge/Artificial%20Intelligence-Learning-7C3AED?style=flat-square"/>
-<img src="https://img.shields.io/badge/Machine%20Learning-Learning-2563EB?style=flat-square"/>
+\
 
----
 
-## 🌐 Web3 Experience & Contributions
+### Development Tools
 
-My Web3 journey has allowed me to contribute to different communities and ecosystems through content creation, community engagement, education and leadership.
 
-Some of my experiences include
 
-<table>
-<tr>
-<td width="35%">
+\
 
-**Hausa Hub**
 
-</td>
-<td>
+### AI & Emerging Technology
 
-Head of Academic Learning
+\
 
-</td>
-</tr>
-<tr>
-<td>
 
-**A Network**
+### Research & Analysis
 
-</td>
-<td>
+\
 
-Commander
 
-</td>
-</tr>
-<tr>
-<td>
+## 🌐 My Web3 Journey
 
-**Deltix**
+I've been actively involved in Web3 through community engagement, content creation, education and ecosystem participation.
 
-</td>
-<td>
+Some of my contributions and roles include
 
-Commander
+| Project   | Role                            |
+| --------- | ------------------------------- |
+| Hausa Hub | Head of Academic Learning       |
+| A Network | Commander                       |
+| Deltix    | Commander                       |
+| FBYT      | Ambassador                      |
+| GoldFish  | Contributor and Content Creator |
 
-</td>
-</tr>
-<tr>
-<td>
-
-**FBYT**
-
-</td>
-<td>
-
-Ambassador
-
-</td>
-</tr>
-<tr>
-<td>
-
-**GoldFish**
-
-</td>
-<td>
-
-Community Contributor and Content Creator
-
-</td>
-</tr>
-</table>
-
-These experiences have helped me develop communication, research, leadership, content creation and community management skills.
-
----
+My experience has helped me develop skills in communication, community coordination, educational content, research and ecosystem engagement.
 
 ## 🎓 Education & Professional Development
 
-**Medical Education**
+**Federal University Dutse**
 
-Currently pursuing medical studies.
+Medical Student
 
 **iDICE Programme**
 
-Among the first selected cohort of participants in the Investment in Digital and Creative Enterprises programme. Currently undertaking AI and Machine Learning training.
+AI and Machine Learning Intern
 
-**Hausa Hub Cohort 1**
+**Hausa Hub**
 
-Completed the GitHub class, gaining practical experience with Termux, local repositories and pushing code to remote repositories.
+Completed Cohort 1 GitHub training, gaining practical experience with local repositories, Git and GitHub workflows.
 
 **Coddy**
 
-Completed practical Python training and exercises.
+Completed practical Python training and developed foundational programming knowledge.
 
----
+**W3Schools**
+
+Previously completed HTML training and started learning CSS. Currently revisiting web development concepts.
+
+## 📚 Currently Learning
+
+• Improving my Python fundamentals
+
+• Revisiting HTML and CSS
+
+• Building a stronger foundation in AI and Machine Learning
+
+• Exploring AI agent development
+
+• Improving my research and analytical skills
+
+• Becoming more comfortable with Git and GitHub workflows
 
 ## 🚀 Projects & Practical Work
 
-I'm building my technical experience through continuous learning and practical exercises.
+I'm working towards turning what I learn into practical projects.
 
-This section will grow as I document and publish projects that demonstrate what I can do.
+My focus is on building a foundation in programming, web development and AI before taking on more advanced projects.
 
-<div align="center">
-
-<img src="https://img.shields.io/badge/More%20Projects-Coming%20As%20I%20Build-312E81?style=for-the-badge"/>
-
-</div>
-
----
+As I complete projects, I'll document them here and share what I've learned along the way.
 
 ## 📊 GitHub Activity
 
-<div align="center">
+\<div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Erderm001&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
+\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Erderm001&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=Erderm001\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" alt="GitHub Stats" />
 
-<br/>
+\<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Erderm001&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Erderm001\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages" />
 
-<img src="https://streak-stats.demolab.com?user=Erderm001&theme=tokyonight&hide_border=true"/>
+\<img src="[https://streak-stats.demolab.com?user=Erderm001&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Erderm001\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak" />
 
-</div>
-
----
+\</div>
 
 ## 🤝 Let's Connect
 
-I'm open to meaningful collaborations, learning opportunities, community initiatives and opportunities to contribute to technology-driven projects.
+I'm always open to learning, collaborating, sharing ideas and connecting with people working across technology and Web3.
 
-<div align="center">
+\<div align="center">
 
-<a href="https://x.com/_erderm">
-<img src="https://img.shields.io/badge/Connect%20on%20X-000000?style=for-the-badge&logo=x&logoColor=white"/>
-</a>
 
-<a href="https://bit.ly/ErdermPortfolio">
-<img src="https://img.shields.io/badge/Explore%20My%20Portfolio-312E81?style=for-the-badge&logo=notion&logoColor=white"/>
-</a>
+\
 
-<a href="mailto:ererview@gmail.com">
-<img src="https://img.shields.io/badge/Contact%20Me-1D4ED8?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
 
-<br/><br/>
+\</div>
 
-**Thanks for stopping by!**
+\<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:312E81,100:09090B&height=110&section=footer" width="100%"/>
+*Learning, building and growing one step at a time.*
 
-</div>
+\</div>
