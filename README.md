@@ -31,7 +31,7 @@
 </table>
 </div>
 
-## 👋 About Me
+##  About Me
 
 I'm a medical student, Web3 contributor and technology enthusiast interested in how emerging technologies can solve real world problems.
 
@@ -43,7 +43,7 @@ Beyond my academic and Web3 activities, I'm interested in developing practical s
 
 I believe in learning by doing, staying curious and continuously improving.
 
-## 🧠 Areas of Interest & Learning
+##  Areas of Interest & Learning
 
 <table>
 <tr>
@@ -80,7 +80,7 @@ I believe in learning by doing, staying curious and continuously improving.
 </tr>
 </table>
 
-## 🛠️ Skills & Tools
+##  Skills & Tools
 
 ### Programming & Web Development
 
@@ -105,7 +105,7 @@ I believe in learning by doing, staying curious and continuously improving.
 ![Research](https://img.shields.io/badge/Research-Information_Gathering-0A7B83?style=for-the-badge)
 ![Critical Thinking](https://img.shields.io/badge/Critical_Thinking-Developing-4169E1?style=for-the-badge)
 
-## 🌐 My Web3 Journey
+##  My Web3 Journey
 
 I've been actively involved in Web3 through community engagement, content creation, education and ecosystem participation.
 
@@ -121,7 +121,7 @@ Some of my contributions and roles include
 
 My experience has helped me develop skills in communication, community coordination, educational content, research and ecosystem engagement.
 
-## 🎓 Education & Professional Development
+##  Education & Professional Development
 
 **Federal University Dutse**
 
@@ -143,7 +143,7 @@ Completed practical Python training and developed foundational programming knowl
 
 Previously completed HTML training and started learning CSS. Currently revisiting web development concepts.
 
-## 📚 Currently Learning
+##  Currently Learning
 
 - Improving my Python fundamentals
 - Revisiting HTML and CSS
@@ -152,7 +152,7 @@ Previously completed HTML training and started learning CSS. Currently revisitin
 - Improving my research and analytical skills
 - Becoming more comfortable with Git and GitHub workflows
 
-## 🚀 Projects & Practical Work
+##  Projects & Practical Work
 
 I'm working towards turning what I learn into practical projects.
 
@@ -160,7 +160,7 @@ My focus is on building a foundation in programming, web development and AI befo
 
 As I complete projects, I'll document them here and share what I've learned along the way.
 
-## 📊 GitHub Activity
+##  GitHub Activity
 
 <div align="center">
 
@@ -172,7 +172,7 @@ As I complete projects, I'll document them here and share what I've learned alon
 
 </div>
 
-## 🤝 Let's Connect
+##  Let's Connect
 
 I'm always open to learning, collaborating, sharing ideas and connecting with people working across technology and Web3.
 
